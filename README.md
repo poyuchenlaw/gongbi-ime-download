@@ -1,0 +1,1 @@
+共筆輸入法的安裝檔。下載與更新說明見 https://securatw.com/ime/ 。
